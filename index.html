@@ -24,7 +24,12 @@
       </ul>
     </nav>
   </header>
+<body>
+  <section class="Dark_Mode">
+     <button id="theme-toggle">🌙 Dark Mode</button>
+  </section>
 
+  <main>
   <main>
 
     <!-- 2. Hero Section: Nama, Tagline, Foto Profil -->
@@ -98,7 +103,7 @@
     <!-- 5. Form Kontak -->
     <section id="kontak">
       <h2>Hubungi Saya</h2>
-      <form action="#" method="post">
+      <form id="Form_Kontak" method="post">
         <p>
           <label for="nama">Nama:</label><br>
           <input type="text" id="nama" name="nama" required>
@@ -112,6 +117,7 @@
           <textarea id="pesan" name="pesan" rows="5" cols="40" required></textarea>
         </p>
         <button type="submit">Submit</button>
+        <p id="Kalimat" aria-live="polite"></p>
       </form>
     </section>
 
@@ -122,4 +128,5 @@
   </footer>
 
 </body>
+<script src="script.js" defer></script>
 </html>
