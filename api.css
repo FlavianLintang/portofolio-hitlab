@@ -1,0 +1,54 @@
+.api-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+}
+
+#status {
+  text-align: center;
+  min-height: 24px;
+}
+
+#status.error {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.user-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-card h3 {
+  margin-top: 0;
+}
+
+.user-card p {
+  margin: 6px 0;
+  word-break: break-word;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .user-grid {
+    grid-template-columns: 1fr;
+  }
+}
